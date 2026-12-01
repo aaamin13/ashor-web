@@ -221,6 +221,7 @@ export const artists: Artist[] = [
   {
     name: { en: "Farah Amin", bn: "Farah Amin" },
     photo: "/images/IMG_9627 - Farah Amin.jpeg",
+    type: "Host",
     austinResidentSince: "1997",
     performingSince: "1980",
     favoriteGenre: "Folk, modern",
@@ -267,6 +268,7 @@ export const artists: Artist[] = [
   },
   {
     name: { en: "Pial", bn: "Pial" },
+    photo: "/images/8af33266-36bf-4ed3-8edd-3ffc09d8669a - Pial.jpeg",
     type: "কিছু পারি না",
     austinResidentSince: "2007",
     performingSince: "1981",
