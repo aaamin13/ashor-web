@@ -20,6 +20,8 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 Artist profiles are maintained in [`src/lib/content.ts`](src/lib/content.ts). To add a photo, place it in `public/images` and set the artist's `photo` to its path, such as `/images/artist.jpg`. Leave `photo` unset when no image is available.
 
+Photos are cropped to a square; set `photoPosition: "top"` to align the crop to the top when needed. Artists are sorted by their English names, followed by profiles with `displayLast` in ascending order.
+
 Add season numbers to each artist's `seasons` array when known (for example, `seasons: [1, 3]`). Empty arrays are not displayed and do not add artists to a season's cast. Form responses are displayed as submitted in both language versions until translations are available.
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.

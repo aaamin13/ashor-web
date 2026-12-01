@@ -139,19 +139,22 @@ export const seasons: Season[] = [
 export type Artist = {
   name: T;
   photo?: string;
+  photoPosition?: string;
   type?: string;
   austinResidentSince?: string;
   performingSince?: string;
   favoriteGenre?: string;
   seasons: number[];
   blurb?: string;
+  displayLast?: number;
 };
 
 // Form responses are shown as submitted in both languages until translations are available.
-export const artists: Artist[] = [
+const artistProfiles: Artist[] = [
   {
     name: { en: "Sudip Paul", bn: "Sudip Paul" },
     photo: "/images/img_1_1714151623759 - Sudip Paul.jpg",
+    photoPosition: "top",
     type: "Vocal",
     austinResidentSince: "2022",
     performingSince: "2021",
@@ -172,6 +175,8 @@ export const artists: Artist[] = [
   {
     name: { en: "Galib Hassan", bn: "Galib Hassan" },
     photo: "/images/PXL_20240629_234910729~2 (1) - Galib Hassan.jpg",
+    photoPosition: "top",
+    displayLast: 2,
     type: "Bass, Vocal",
     austinResidentSince: "1988",
     performingSince: "1989",
@@ -272,14 +277,15 @@ export const artists: Artist[] = [
     name: { en: "Midori", bn: "Midori" },
     photo: "/images/Midori.jpeg",
     type: "Vocal",
-    austinResidentSince: "2025",
-    performingSince: "2026",
+    austinResidentSince: "",
+    performingSince: "",
     favoriteGenre: "",
     seasons: [1, 3],
   },
   {
     name: { en: "Aanik", bn: "Aanik" },
     photo: "/images/AAanik.jpg",
+    photoPosition: "top",
     type: "Cello",
     austinResidentSince: "2010",
     performingSince: "2015",
@@ -289,6 +295,7 @@ export const artists: Artist[] = [
   {
     name: { en: "Masud Khandker", bn: "Masud Khandker" },
     photo: "/images/Masud - Masud Khandker.JPEG",
+    displayLast: 1,
     type: "Vocal",
     austinResidentSince: "1998",
     performingSince: "Since I was six years old",
@@ -299,6 +306,7 @@ export const artists: Artist[] = [
   {
     name: { en: "Pial", bn: "Pial" },
     photo: "/images/8af33266-36bf-4ed3-8edd-3ffc09d8669a - Pial.jpeg",
+    displayLast: 3,
     type: "কিছু পারি না",
     austinResidentSince: "2007",
     performingSince: "1981",
@@ -307,6 +315,13 @@ export const artists: Artist[] = [
     blurb: "সৃষ্টি সুখের উল্লাস",
   },
 ];
+
+export const artists = [...artistProfiles].sort((a, b) => {
+  if (a.displayLast !== undefined || b.displayLast !== undefined) {
+    return (a.displayLast ?? 0) - (b.displayLast ?? 0);
+  }
+  return a.name.en.localeCompare(b.name.en, "en");
+});
 
 export const organizers: { name: T; role: T }[] = [
   { name: { en: "Organizer Name", bn: "আয়োজকের নাম" }, role: { en: "Founder", bn: "প্রতিষ্ঠাতা" } },

@@ -23,6 +23,7 @@ export default async function Artists({ params }: { params: Promise<{ lang: stri
                 width={400}
                 height={400}
                 className="mb-4 aspect-square w-full rounded-md object-cover"
+                style={{ objectPosition: a.photoPosition }}
                 sizes="(max-width: 640px) 100vw, 50vw"
               />
             )}
