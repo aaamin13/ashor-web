@@ -140,6 +140,7 @@ export type Artist = {
   name: T;
   photo?: string;
   photoPosition?: string;
+  photoScale?: number;
   type?: string;
   austinResidentSince?: string;
   performingSince?: string;
@@ -207,6 +208,7 @@ const artistProfiles: Artist[] = [
   {
     name: { en: "Dolon", bn: "Dolon" },
     photo: "/images/IMG_1124 - Dolon Darpan Mahmud.jpeg",
+    photoPosition: "top",
     type: "Vocal",
     austinResidentSince: "2017",
     performingSince: "2020",
@@ -217,6 +219,7 @@ const artistProfiles: Artist[] = [
   {
     name: { en: "Sheikh Dina", bn: "Sheikh Dina" },
     photo: "/images/8e7b27df-e397-44e3-a834-f6bbfd7a2bf8 - SHEIKH DINA.jpeg",
+    photoPosition: "top",
     type: "Vocal",
     austinResidentSince: "Since 2024",
     performingSince: "Age of 13",
@@ -237,6 +240,7 @@ const artistProfiles: Artist[] = [
   {
     name: { en: "Rana Parvez", bn: "Rana Parvez" },
     photo: "/images/IMG_7610 - Rana Parvez.jpeg",
+    photoPosition: "top",
     type: "Vocal",
     austinResidentSince: "2009",
     performingSince: "2021",
@@ -247,6 +251,8 @@ const artistProfiles: Artist[] = [
   {
     name: { en: "Rajesh Deb", bn: "Rajesh Deb" },
     photo: "/images/Raj.jpeg",
+    photoPosition: "top",
+    photoScale: 1.15,
     type: "Lead and back vocal",
     austinResidentSince: "2025",
     performingSince: "2026",
@@ -257,6 +263,8 @@ const artistProfiles: Artist[] = [
   {
     name: { en: "Suma Barman", bn: "Suma Barman" },
     photo: "/images/Nupur-Suma.jpeg",
+    photoPosition: "top",
+    photoScale: 1.15,
     type: "Vocal and Manjira Instrument",
     austinResidentSince: "2025",
     performingSince: "2026",

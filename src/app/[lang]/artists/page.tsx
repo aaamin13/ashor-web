@@ -17,15 +17,21 @@ export default async function Artists({ params }: { params: Promise<{ lang: stri
         {artists.map((a) => (
           <article key={a.name.en} className="rounded-md border border-line bg-white p-5">
             {a.photo && (
-              <Image
-                src={a.photo}
-                alt={a.name[lang]}
-                width={400}
-                height={400}
-                className="mb-4 aspect-square w-full rounded-md object-cover"
-                style={{ objectPosition: a.photoPosition }}
-                sizes="(max-width: 640px) 100vw, 50vw"
-              />
+              <div className="mb-4 aspect-square overflow-hidden rounded-md">
+                <Image
+                  src={a.photo}
+                  alt={a.name[lang]}
+                  width={400}
+                  height={400}
+                  className="h-full w-full object-cover"
+                  style={{
+                    objectPosition: a.photoPosition,
+                    transform: a.photoScale ? `scale(${a.photoScale})` : undefined,
+                    transformOrigin: "top center",
+                  }}
+                  sizes="(max-width: 640px) 100vw, 50vw"
+                />
+              </div>
             )}
             <h2 className="text-xl font-semibold">{a.name[lang]}</h2>
             {a.type && <p className="text-sm text-accent">{a.type}</p>}
