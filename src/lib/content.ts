@@ -64,6 +64,10 @@ export const ui = {
     bn: "যাঁদের গানে আসর প্রাণ পায়।",
   },
   participated: { en: "Seasons", bn: "অংশগ্রহণ" },
+  austinResidentSince: { en: "Austin resident since", bn: "অস্টিনে বসবাস শুরু" },
+  performingSince: { en: "Performing since", bn: "পরিবেশনা শুরু" },
+  favoriteGenre: { en: "Favorite genre", bn: "প্রিয় সংগীতধারা" },
+  ashorExcitement: { en: "What excites me about Ashor", bn: "আসর নিয়ে আমার উচ্ছ্বাস" },
   videosTitle: { en: "Official Videos", bn: "অফিসিয়াল ভিডিও" },
   videosIntro: {
     en: "Ashor-approved videos will be linked here.",
@@ -134,34 +138,141 @@ export const seasons: Season[] = [
 
 export type Artist = {
   name: T;
-  type: T;
+  photo?: string;
+  type?: string;
+  austinResidentSince?: string;
+  performingSince?: string;
+  favoriteGenre?: string;
   seasons: number[];
-  bio: T;
-  blurb: T;
+  blurb?: string;
 };
 
-// Placeholder entries — replace with real artists.
+// Form responses are shown as submitted in both languages until translations are available.
 export const artists: Artist[] = [
   {
-    name: { en: "Artist Name One", bn: "শিল্পীর নাম এক" },
-    type: { en: "Vocalist", bn: "কণ্ঠশিল্পী" },
-    seasons: [1, 2],
-    bio: { en: "Short bio goes here.", bn: "সংক্ষিপ্ত পরিচিতি এখানে।" },
-    blurb: { en: "“A few words from the artist.”", bn: "“শিল্পীর কয়েকটি কথা।”" },
+    name: { en: "Sudip Paul", bn: "Sudip Paul" },
+    photo: "/images/img_1_1714151623759 - Sudip Paul.jpg",
+    type: "Vocal",
+    austinResidentSince: "2022",
+    performingSince: "2021",
+    favoriteGenre: "Folk",
+    seasons: [3],
+    blurb: "The care and love into making such an intricately planned musical program",
   },
   {
-    name: { en: "Artist Name Two", bn: "শিল্পীর নাম দুই" },
-    type: { en: "Cellist", bn: "চেলোবাদক" },
-    seasons: [1, 3],
-    bio: { en: "Short bio goes here.", bn: "সংক্ষিপ্ত পরিচিতি এখানে।" },
-    blurb: { en: "“A few words from the artist.”", bn: "“শিল্পীর কয়েকটি কথা।”" },
-  },
-  {
-    name: { en: "Artist Name Three", bn: "শিল্পীর নাম তিন" },
-    type: { en: "Flutist", bn: "বংশীবাদক" },
+    name: { en: "Riyan Khandker", bn: "Riyan Khandker" },
+    photo: "/images/IMG_4971 - Riyan K.jpeg",
+    type: "Vocals and Keyboard/Piano",
+    austinResidentSince: "2003",
+    performingSince: "2005",
+    favoriteGenre: "R&B and Indie Pop",
     seasons: [2, 3],
-    bio: { en: "Short bio goes here.", bn: "সংক্ষিপ্ত পরিচিতি এখানে।" },
-    blurb: { en: "“A few words from the artist.”", bn: "“শিল্পীর কয়েকটি কথা।”" },
+    blurb: "It gives me the opportunity to continue expressing my passion and skills for music while connecting with my roots as a first-generation Bengali American.",
+  },
+  {
+    name: { en: "Galib Hassan", bn: "Galib Hassan" },
+    photo: "/images/PXL_20240629_234910729~2 (1) - Galib Hassan.jpg",
+    type: "Bass, Vocal",
+    austinResidentSince: "1988",
+    performingSince: "1989",
+    favoriteGenre: "Ghazals",
+    seasons: [1, 2, 3],
+    blurb: "Seeing a new blend of artists working together for each performance.",
+  },
+  {
+    name: { en: "Soham Roy", bn: "Soham Roy" },
+    photo: "/images/IMG-20261125-WA0001 - Soham Roy.jpg",
+    type: "Instrument - flute",
+    austinResidentSince: "2018",
+    performingSince: "2007",
+    favoriteGenre: "Semi-classical",
+    seasons: [],
+    blurb: "The high standard of performers and the musical storytelling methodology",
+  },
+  {
+    name: { en: "Progga Chirontoni", bn: "Progga Chirontoni" },
+    type: "Vocal",
+    austinResidentSince: "2018",
+    performingSince: "2002",
+    favoriteGenre: "Semi-classical is my most favorite that blends classical with modern, followed by some country and folk.",
+    seasons: [3],
+    blurb: "I love how music and good artistry brings people together! Having grown up singing, I am excited to present a beautiful musical evening with all the talented musicians on stage and be part of a meaningful presentation of the music of Bangla.",
+  },
+  {
+    name: { en: "Dolon", bn: "Dolon" },
+    photo: "/images/IMG_1124 - Dolon Darpan Mahmud.jpeg",
+    type: "Vocal",
+    austinResidentSince: "2017",
+    performingSince: "2020",
+    favoriteGenre: "Semi Classical, Light Music, Melodic, Pop",
+    seasons: [3],
+    blurb: "I’m excited to work with all the amazing artists and musical genius’s on same stage.",
+  },
+  {
+    name: { en: "Sheikh Dina", bn: "Sheikh Dina" },
+    photo: "/images/8e7b27df-e397-44e3-a834-f6bbfd7a2bf8 - SHEIKH DINA.jpeg",
+    type: "Vocal",
+    austinResidentSince: "Since 2024",
+    performingSince: "Age of 13",
+    favoriteGenre: "Folk",
+    seasons: [2, 3],
+    blurb: "First and foremost, bringing Bangla music to life abroad, with the right musical arrangements, talented musicians, and people who genuinely share the same passion, would have been almost impossible if I hadn’t seen Ashor.\nI’m truly grateful to have found a space where our music, culture, and creativity can come together and flourish. It takes a great initiative to bring people like us together and create opportunities to celebrate our roots through music.\n\nWhat a beautiful initiative, and what beautiful people behind it. ❤️",
+  },
+  {
+    name: { en: "Farah Amin", bn: "Farah Amin" },
+    photo: "/images/IMG_9627 - Farah Amin.jpeg",
+    austinResidentSince: "1997",
+    performingSince: "1980",
+    favoriteGenre: "Folk, modern",
+    seasons: [1, 2, 3],
+    blurb: "Seeing participants’ passion for music and the theme based program concept",
+  },
+  {
+    name: { en: "Rana Parvez", bn: "Rana Parvez" },
+    photo: "/images/IMG_7610 - Rana Parvez.jpeg",
+    type: "Vocal",
+    austinResidentSince: "2009",
+    performingSince: "2021",
+    favoriteGenre: "Rock",
+    seasons: [1, 3],
+    blurb: "Serving musicians who use their gifts to spread love, compassion, joy and connection throughout our communities.",
+  },
+  {
+    name: { en: "Rajesh Deb", bn: "Rajesh Deb" },
+    type: "Lead and back vocal",
+    austinResidentSince: "2025",
+    performingSince: "2026",
+    favoriteGenre: "Band, Modern songs mostly, a little bit of Tagore songs",
+    seasons: [2, 3],
+    blurb: "I love the idea of presenting songs in a unique way instead of sticking to a traditional style of singing, like creating a mashup by blending multiple songs together. This year, I'm especially looking forward to exploring patriotic songs I don’t usually choose to sing, and working with talented musicians always brings new energy, creativity, and inspiration to the music.",
+  },
+  {
+    name: { en: "Suma Barman", bn: "Suma Barman" },
+    type: "Vocal and Manjira Instrument",
+    austinResidentSince: "2025",
+    performingSince: "2026",
+    favoriteGenre: "Modern classical song",
+    seasons: [],
+    blurb: "I enjoy singing at Ashor because working with such talented musicians allows me to present my songs in a beautiful way. The show has clear themes, and they carefully choose songs that suit each singer's voice.",
+  },
+  {
+    name: { en: "Masud Khandker", bn: "Masud Khandker" },
+    photo: "/images/Masud - Masud Khandker.JPEG",
+    type: "Vocal",
+    austinResidentSince: "1998",
+    performingSince: "Since I was six years old",
+    favoriteGenre: "Classic বাংলা আধুনিক গান",
+    seasons: [1 , 2, 3],
+    blurb: "Discovering and working with talented local artists (Austinites).",
+  },
+  {
+    name: { en: "Pial", bn: "Pial" },
+    type: "কিছু পারি না",
+    austinResidentSince: "2007",
+    performingSince: "1981",
+    favoriteGenre: "আমি সব খাই।",
+    seasons: [1, 2, 3],
+    blurb: "সৃষ্টি সুখের উল্লাস",
   },
 ];
 

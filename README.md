@@ -16,6 +16,12 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+## Artist profiles
+
+Artist profiles are maintained in [`src/lib/content.ts`](src/lib/content.ts). To add a photo, place it in `public/images` and set the artist's `photo` to its path, such as `/images/artist.jpg`. Leave `photo` unset when no image is available.
+
+Add season numbers to each artist's `seasons` array when known (for example, `seasons: [1, 3]`). Empty arrays are not displayed and do not add artists to a season's cast. Form responses are displayed as submitted in both language versions until translations are available.
+
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.

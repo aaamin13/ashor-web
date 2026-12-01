@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { isLang, ui, artists } from "@/lib/content";
 
@@ -15,13 +16,30 @@ export default async function Artists({ params }: { params: Promise<{ lang: stri
       <div className="mt-8 grid gap-6 sm:grid-cols-2">
         {artists.map((a) => (
           <article key={a.name.en} className="rounded-md border border-line bg-white p-5">
+            {a.photo && (
+              <Image
+                src={a.photo}
+                alt={a.name[lang]}
+                width={400}
+                height={400}
+                className="mb-4 aspect-square w-full rounded-md object-cover"
+                sizes="(max-width: 640px) 100vw, 50vw"
+              />
+            )}
             <h2 className="text-xl font-semibold">{a.name[lang]}</h2>
-            <p className="text-sm text-accent">{a.type[lang]}</p>
-            <p className="mt-3 text-ink">{a.bio[lang]}</p>
-            <p className="mt-3 italic text-muted">{a.blurb[lang]}</p>
-            <p className="mt-3 text-xs text-muted">
-              {ui.participated[lang]}: {a.seasons.join(", ")}
-            </p>
+            {a.type && <p className="text-sm text-accent">{a.type}</p>}
+            <dl className="mt-3 space-y-1 text-sm text-ink">
+              {a.austinResidentSince && <div><dt className="inline font-semibold">{ui.austinResidentSince[lang]}: </dt><dd className="inline">{a.austinResidentSince}</dd></div>}
+              {a.performingSince && <div><dt className="inline font-semibold">{ui.performingSince[lang]}: </dt><dd className="inline">{a.performingSince}</dd></div>}
+              {a.favoriteGenre && <div><dt className="inline font-semibold">{ui.favoriteGenre[lang]}: </dt><dd className="inline">{a.favoriteGenre}</dd></div>}
+              {a.seasons.length > 0 && <div><dt className="inline font-semibold">{ui.participated[lang]}: </dt><dd className="inline">{a.seasons.join(", ")}</dd></div>}
+            </dl>
+            {a.blurb && (
+              <div className="mt-3 text-muted">
+                <p className="text-sm font-semibold">{ui.ashorExcitement[lang]}</p>
+                <p className="whitespace-pre-line italic">{a.blurb}</p>
+              </div>
+            )}
           </article>
         ))}
       </div>
