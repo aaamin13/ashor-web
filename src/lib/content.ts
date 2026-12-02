@@ -65,6 +65,7 @@ export const ui = {
   },
   participated: { en: "Seasons", bn: "অংশগ্রহণ" },
   filterBySeason: { en: "Filter by season", bn: "সিজন অনুযায়ী দেখুন" },
+  clearSeasonFilter: { en: "Clear filters", bn: "ফিল্টার মুছুন" },
   noArtistsForSeason: { en: "No artists are listed for this season yet.", bn: "এই সিজনের জন্য এখনো কোনো শিল্পী তালিকাভুক্ত নন।" },
   viewArtistProfile: { en: "View artist profile", bn: "শিল্পীর পরিচিতি দেখুন" },
   close: { en: "Close", bn: "বন্ধ করুন" },
