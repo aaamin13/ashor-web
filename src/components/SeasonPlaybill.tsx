@@ -80,7 +80,8 @@ export function SeasonPlaybill({ season, artists, lang }: { season: Season; arti
       <p className="mt-2 text-muted">{ui.playbillIntro[lang]}</p>
       <div
         ref={containerRef}
-        className="playbill mt-4 overflow-hidden rounded-md border border-line bg-forest text-paper"
+        className="playbill mt-4 overflow-hidden rounded-md border border-line text-paper"
+        data-theme={season.playbillTheme}
         role="region"
         aria-label={`${ui.playbill[lang]} — ${season.title[lang]}`}
         aria-roledescription={lang === "en" ? "carousel" : "স্লাইড প্রদর্শনী"}

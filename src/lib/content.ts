@@ -107,6 +107,7 @@ export type Season = {
   slug: string;
   n: number;
   img: string;
+  playbillTheme: "warm" | "moonlight" | "forest";
   status: "past" | "upcoming";
   title: T;
   subtitle?: T;
@@ -126,6 +127,7 @@ export const seasons: Season[] = [
     slug: "chhayachhondo",
     n: 1,
     img: "/images/s1.jpg",
+    playbillTheme: "warm",
     status: "past",
     title: { en: "Chhayachhondo", bn: "ছায়াছন্দ" },
     date: "2025-06-29",
@@ -140,6 +142,7 @@ export const seasons: Season[] = [
     slug: "jochhonabilash",
     n: 2,
     img: "/images/s2.png",
+    playbillTheme: "moonlight",
     status: "past",
     title: { en: "Jochhonabilash", bn: "জোছনাবিলাস" },
     date: "2026-01-31",
@@ -162,6 +165,7 @@ You are all invited to our Jochhonabilash. See you there.`,
     slug: "purbo-poshchim",
     n: 3,
     img: "/images/s3.png",
+    playbillTheme: "forest",
     status: "upcoming",
     title: { en: "Purbo-Poshchim", bn: "পূর্ব-পশ্চিম" },
     date: "2026-12-04",
