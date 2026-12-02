@@ -64,6 +64,8 @@ export const ui = {
     bn: "যাঁদের গানে আসর প্রাণ পায়।",
   },
   participated: { en: "Seasons", bn: "অংশগ্রহণ" },
+  filterBySeason: { en: "Filter by season", bn: "সিজন অনুযায়ী দেখুন" },
+  noArtistsForSeason: { en: "No artists are listed for this season yet.", bn: "এই সিজনের জন্য এখনো কোনো শিল্পী তালিকাভুক্ত নন।" },
   viewArtistProfile: { en: "View artist profile", bn: "শিল্পীর পরিচিতি দেখুন" },
   close: { en: "Close", bn: "বন্ধ করুন" },
   austinResidentSince: { en: "Austin resident since", bn: "অস্টিনে বসবাস শুরু" },
