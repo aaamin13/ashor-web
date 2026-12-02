@@ -380,7 +380,7 @@ const artistProfiles: Artist[] = [
   },
   {
     name: { en: "Suma Barman", bn: "Suma Barman" },
-    photo: "/images/Nupur-Suma.jpeg",
+    photo: "/images/Suma.png",
     photoPosition: "top",
     photoScale: 1.15,
     photoScaleOrigin: "top right",
@@ -415,9 +415,10 @@ const artistProfiles: Artist[] = [
     photoPosition: "top",
     type: "Cello",
     austinResidentSince: "2010",
-    performingSince: "2015",
-    favoriteGenre: "",
+    performingSince: "2016",
+    favoriteGenre: "All Good Music",
     seasons: [2, 3],
+    blurb: "The unique experience of bringing the Cello into the world of Bangla music",
   },
   {
     name: { en: "Masud Khandker", bn: "Masud Khandker" },
