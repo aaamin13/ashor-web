@@ -27,7 +27,7 @@ export default async function Artists({ params }: { params: Promise<{ lang: stri
                   style={{
                     objectPosition: a.photoPosition,
                     transform: a.photoScale ? `scale(${a.photoScale})` : undefined,
-                    transformOrigin: "top center",
+                    transformOrigin: a.photoScaleOrigin ?? "top center",
                   }}
                   sizes="(max-width: 640px) 100vw, 50vw"
                 />

@@ -141,6 +141,7 @@ export type Artist = {
   photo?: string;
   photoPosition?: string;
   photoScale?: number;
+  photoScaleOrigin?: string;
   type?: string;
   austinResidentSince?: string;
   performingSince?: string;
@@ -253,6 +254,7 @@ const artistProfiles: Artist[] = [
     photo: "/images/Raj.jpeg",
     photoPosition: "top",
     photoScale: 1.15,
+    photoScaleOrigin: "top right",
     type: "Lead and back vocal",
     austinResidentSince: "2025",
     performingSince: "2026",
@@ -265,11 +267,12 @@ const artistProfiles: Artist[] = [
     photo: "/images/Nupur-Suma.jpeg",
     photoPosition: "top",
     photoScale: 1.15,
+    photoScaleOrigin: "top right",
     type: "Vocal and Manjira Instrument",
     austinResidentSince: "2025",
     performingSince: "2026",
     favoriteGenre: "Modern classical song",
-    seasons: [],
+    seasons: [2,3],
     blurb: "I enjoy singing at Ashor because working with such talented musicians allows me to present my songs in a beautiful way. The show has clear themes, and they carefully choose songs that suit each singer's voice.",
   },
   {
