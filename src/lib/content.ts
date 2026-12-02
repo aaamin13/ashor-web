@@ -64,6 +64,8 @@ export const ui = {
     bn: "যাঁদের গানে আসর প্রাণ পায়।",
   },
   participated: { en: "Seasons", bn: "অংশগ্রহণ" },
+  viewArtistProfile: { en: "View artist profile", bn: "শিল্পীর পরিচিতি দেখুন" },
+  close: { en: "Close", bn: "বন্ধ করুন" },
   austinResidentSince: { en: "Austin resident since", bn: "অস্টিনে বসবাস শুরু" },
   performingSince: { en: "Performing since", bn: "পরিবেশনা শুরু" },
   favoriteGenre: { en: "Favorite genre", bn: "প্রিয় সংগীতধারা" },

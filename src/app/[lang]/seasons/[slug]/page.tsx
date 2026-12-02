@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { notFound } from "next/navigation";
+import { SeasonArtists } from "@/components/SeasonArtists";
 import { LANGS, isLang, ui, seasons, artists } from "@/lib/content";
 
 export function generateStaticParams() {
@@ -32,7 +33,7 @@ export default async function SeasonPage({ params }: { params: Promise<{ lang: s
       {cast.length > 0 && (
         <section className="mt-10">
           <h2 className="text-2xl font-semibold text-forest">{ui.nav.artists[lang]}</h2>
-          <p className="mt-2 text-muted">{cast.map((a) => a.name[lang]).join(" · ")}</p>
+          <SeasonArtists artists={cast} lang={lang} />
         </section>
       )}
     </div>

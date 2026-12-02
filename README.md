@@ -24,6 +24,8 @@ Photos are cropped to a square; set `photoPosition: "top"` to align the crop to 
 
 Add season numbers to each artist's `seasons` array when known (for example, `seasons: [1, 3]`). Empty arrays are not displayed and do not add artists to a season's cast. Form responses are displayed as submitted in both language versions until translations are available.
 
+Season detail pages show each season's cast as clickable artist cards. The profile dialog uses the same information and photo framing as the artists page; artists without a photo have a placeholder on their season card.
+
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
