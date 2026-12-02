@@ -96,6 +96,14 @@ export type Season = {
   title: T;
   subtitle?: T;
   blurb: T;
+  date: string;
+  dateLabel: T;
+  time: T;
+};
+
+export const seasonVenue: T = {
+  en: "St Philip's United Methodist Church, Round Rock",
+  bn: "সেন্ট ফিলিপস ইউনাইটেড মেথডিস্ট চার্চ, রাউন্ড রক",
 };
 
 export const seasons: Season[] = [
@@ -105,6 +113,9 @@ export const seasons: Season[] = [
     img: "/images/s1.jpg",
     status: "past",
     title: { en: "Chhayachhondo", bn: "ছায়াছন্দ" },
+    date: "2025-06-29",
+    dateLabel: { en: "Sunday, June 29, 2025", bn: "রবিবার, ২৯ জুন ২০২৫" },
+    time: { en: "5:00–7:00 p.m.", bn: "বিকেল ৫টা–সন্ধ্যা ৭টা" },
     blurb: {
       en: "Season 1 — our first evening of Bangla songs. (Description to be added.)",
       bn: "সিজন ১ — বাংলা গানের আমাদের প্রথম সন্ধ্যা। (বিবরণ শীঘ্রই যোগ হবে।)",
@@ -116,9 +127,20 @@ export const seasons: Season[] = [
     img: "/images/s2.png",
     status: "past",
     title: { en: "Jochhonabilash", bn: "জোছনাবিলাস" },
+    date: "2026-01-31",
+    dateLabel: { en: "Saturday, January 31, 2026", bn: "শনিবার, ৩১ জানুয়ারি ২০২৬" },
+    time: { en: "5:00–7:00 p.m.", bn: "বিকেল ৫টা–সন্ধ্যা ৭টা" },
     blurb: {
-      en: "Season 2 — a moonlit celebration in song. (Description to be added.)",
-      bn: "সিজন ২ — গানে গানে জোছনার উৎসব। (বিবরণ শীঘ্রই যোগ হবে।)",
+      en: `Season 2 — As the world turns, the sun sets at the end of the day and darkness descends. In that darkness, the moon lights up the sky, taking a different shape each night. Its light is gentle enough to gaze upon; as the moon grows fuller, its soft silver light grows brighter, seeming to bathe everything around it. We call that spellbinding light jochhona, moonlight. The moon and its light soothe and comfort us, reminding us that we are not alone: the moon is with us, enveloping us in its tender glow.
+
+For ages, people have marvelled at the moon! It has been a beloved, a rival, a scorched piece of bread, an uncle bearing a bindi, and Kajla Didi reciting rhymes. How many songs and poems, how much devotion, have been inspired by the moon and its light! Ashor's second season is dedicated to them. On Saturday, January 31, at five on a winter evening, we will gather again at the same auditorium to sing of the moon and its light.
+
+You are all invited to our Jochhonabilash. See you there.`,
+      bn: `সিজন ২ — পৃথিবীর নিয়মে দিনের শেষে সূর্য ডোবে; আঁধার নামে। সেই অন্ধকারে আকাশ আলো করে ওঠে চাঁদ। একেকদিন একেক রকম অবয়বে। চাঁদ অনেক কোমল - তার দিকে তাকানো যায়; যত পূর্ণ হয় - কোমল রুপোলি আলো আরও বেড়ে যায়, কেমন যেন ভাসিয়ে ফেলে চারদিক। ঘোর তৈরি করা সেই আলোকে আমরা বলি জোছনা। চাঁদ আর জোছনা - মানুষকে শান্ত করে; স্বস্তি দেয়; মানুষ বোঝে - সে একা নয় - চাঁদ আছে তার সঙ্গে জোছনার আদর নিয়ে।
+
+যুগ যুগ ধরে সেই চাঁদকে নিয়ে মানুষের বিস্ময়! চাঁদ কখনো প্রেয়সী, কখনো প্রতিদ্বন্দ্বী, কখনো ঝলসানো রুটি, কখনো মামা - টিপ নিয়ে, কখনও শোলক বলা কাজলা দিদি। চাঁদ আর জোছনা নিয়ে কত কত গান, কবিতা - উপাসনা। আসরের দ্বিতীয় সিজন আমাদের - এই চাঁদ আর জোছনা নিয়েই। আসছে ৩১ শে জানুয়ারি, শনিবার, শীতের সন্ধ্যা পাঁচটায় একই অডিটোরিয়ামে আমরা আবার এক হবো - সেই জোছনার চাঁদ নিয়ে গান করতে।
+
+আমাদের জোছনাবিলাসে নিমন্ত্রণ আপনাদের সবাইকে। দেখা হবে।`,
     },
   },
   {
@@ -127,13 +149,28 @@ export const seasons: Season[] = [
     img: "/images/s3.png",
     status: "upcoming",
     title: { en: "Purbo-Poshchim", bn: "পূর্ব-পশ্চিম" },
+    date: "2026-12-04",
+    dateLabel: { en: "Friday, December 4, 2026", bn: "শুক্রবার, ৪ ডিসেম্বর ২০২৬" },
+    time: { en: "7:00–9:00 p.m.", bn: "সন্ধ্যা ৭টা–রাত ৯টা" },
     subtitle: {
       en: "Time, Music and Bangla",
       bn: "সময়, সংগীত আর বাংলা",
     },
     blurb: {
-      en: "Season 3 — East and West, time, music and Bangla. Details and date to be announced.",
-      bn: "সিজন ৩ — পূর্ব আর পশ্চিম; সময়, সংগীত আর বাংলা। তারিখ ও বিস্তারিত শীঘ্রই জানানো হবে।",
+      en: `Season 3 — East and West: Time, Music and Bangla
+
+What is Bangla, really? A language? A country? A people? A winding map with arms and legs spread out like a person, complete with the Chicken's Neck? Or an undivided region stretching from the Himalayas to the Sundarbans, with a scar of barbed wire down its middle after surgery? Whose Bangla is it?
+
+And what is the sound of Bangla? Is it the melody of rural paths carried to Madison Square Garden by Ravi Shankar, Allauddin Ali Khan and Alla Rakha? The vehicle that made Rabindranath go viral—sorry, made him a world poet? Nazrul's joy of creation? The songs Salil Chowdhury left behind? The mass songs sung by a group of vocalists after Chorompotro on Swadhin Bangla Betar Kendra? The pianos, violins, harmoniums and guitars of Azad Rahman, Alauddin Ali, Khan Ata and Bulbul, from a poor country born through a river of blood? Or the raw voice of Azam Khan? The Bangla rock shaped by the distinctive voices of Ayub Bachchu, James, Miles and so many others? Or the songs of everyday life by Suman, Anjan and Nachiketa? Perhaps it is a few words written by an expatriate musician's unpractised hand, trying to capture a moment in classic rock?
+
+Through songs, we will tell the story of this Bangla, following the passage of time through music's light and shadows. So many stories, so much sorrow, joy, anger, and so, so much love. All in Bangla.
+
+See you at Ashor's third season, “Purbo-Poshchim”! Friday, December 4, at exactly 7 p.m., in the same auditorium, with friends of song both new and old. Everyone is invited.`,
+      bn: `সিজন ৩ — পূর্ব পশ্চিম - সময়, সংগীত  আর বাংলা
+আসলে বাংলাটা কি? একটা ভাষা? একটা দেশ? একটা জাতি? মানুষের মতো হাত পা ছড়ানো চিকেন নেক সহ একটা আঁকাবাঁকা মানচিত্র? নাকি হিমালয় থেকে সুন্দরবন ব্যাপ্ত একটা অবিখন্ড অঞ্চল - মাঝখান দিয়ে শল্য চিকিৎসার পর কাঁটাতারের দাগ? বাংলাটা কার?
+বাংলার সুরটাই বা কি? ম্যাডিসন স্কয়ারে গার্ডেনে রবিশঙ্কর-আলাউদ্দিন আলী খাঁ আর আল্লা রাক্ষার মেঠোপথের মূর্ছনা? রবীন্দ্রনাথের ভাইরাল, থুক্কু, বিশ্বকবি হওয়ার বাহন? নজরুলের সৃষ্টিসুখের উল্লাস? সলিল চৌধুরীর ফেলে আসা গান? স্বাধীন বাংলা বেতার কেন্দ্রের চরমপত্রের পর - এক দল কণ্ঠশিল্পীর গণসংগীত? রক্ত গঙ্গায় জন্মে ওঠা দরিদ্র একটা দেশের কিছু আজাদ রহমান, আলাউদ্দিন আলী, খান আতা, বুলবুলের পিয়ানো, ভায়োলিন, হারমোনিয়াম আর গিটার? নাকি অমসৃণ কণ্ঠে গেয়ে ওঠা আজম খান? কিংবা আইয়ুব বাচ্চু, জেমস, মাইলস, আরো অনেকের নিজস্ব সত্ত্বায় গড়ে ওঠা বাংলা রক? নাকি সুমন অঞ্জন নচিকেতার জীবনমুখী গান? হয়তো প্রবাসী কোনো মিউজিশিয়ানের ক্ল্যাসিক রকে কোনো একটা সময়কে ধরে রাখার চেষ্টায় কাঁচা হাতে লেখা কোনো শব্দ মালা?
+আমরা গানে গানে এই বাংলার গল্প বলবো - সময়ের হাত ধরে - সংগীতের আলো ছায়ায়। অনেক গল্প, অনেক কষ্ট, অনেক আনন্দ, অনেক ক্রোধ, আর অনেক অনেক ভালোবাসা। বাংলাতেই।
+দেখা হবে আসরের তৃতীয় সিজন - “পূর্ব পশ্চিম” -এ! ডিসেম্বরের ৪ তারিখ, শুক্রবার, ঠিক সন্ধ্যা ৭টায়, একই অডিটোরিয়াম এ, নতুন আর পুরানো কিছু গানবন্ধুকে সাথে নিয়ে। সবাইকে নিমন্ত্রণ।`,
     },
   },
 ];

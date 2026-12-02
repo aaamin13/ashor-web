@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { SeasonSchedule } from "@/components/SeasonSchedule";
 import { isLang, ui, seasons } from "@/lib/content";
 
 export const instant = false;
@@ -36,6 +37,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             <span className="text-sm uppercase tracking-wider text-accent">{ui.upcoming[lang]}</span>
             <h2 className="text-2xl font-semibold">{next.title[lang]}</h2>
             {next.subtitle && <p className="text-muted">({next.subtitle[lang]})</p>}
+            <SeasonSchedule season={next} lang={lang} />
           </div>
         </Link>
       )}

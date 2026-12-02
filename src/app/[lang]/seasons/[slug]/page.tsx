@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { SeasonArtists } from "@/components/SeasonArtists";
+import { SeasonSchedule } from "@/components/SeasonSchedule";
 import { LANGS, isLang, ui, seasons, artists } from "@/lib/content";
 
 export function generateStaticParams() {
@@ -23,7 +24,8 @@ export default async function SeasonPage({ params }: { params: Promise<{ lang: s
       </p>
       <h1 className="text-4xl font-bold">{s.title[lang]}</h1>
       {s.subtitle && <p className="text-xl text-muted">{s.subtitle[lang]}</p>}
-      <p className="mt-4 max-w-3xl text-ink">{s.blurb[lang]}</p>
+      <SeasonSchedule season={s} lang={lang} />
+      <p className="mt-4 max-w-3xl whitespace-pre-line text-ink">{s.blurb[lang]}</p>
       {sections.map((t) => (
         <section key={t.en} className="mt-10">
           <h2 className="text-2xl font-semibold text-forest">{t[lang]}</h2>

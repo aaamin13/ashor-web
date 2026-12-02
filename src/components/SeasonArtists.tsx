@@ -24,9 +24,11 @@ export function SeasonArtists({ artists, lang }: { artists: Artist[]; lang: Lang
             onClick={() => openProfile(artist)}
             aria-label={`${ui.viewArtistProfile[lang]}: ${artist.name[lang]}`}
             aria-haspopup="dialog"
-            className="rounded-md border border-line bg-white p-3 text-left transition hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+            className="group rounded-md border border-line bg-white p-3 text-left transition hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
           >
-            <ArtistPhoto artist={artist} sizes="(max-width: 640px) 50vw, (max-width: 768px) 33vw, 25vw" />
+            <div className="grayscale transition-[filter] duration-300 group-hover:grayscale-0 group-focus-visible:grayscale-0 motion-reduce:transition-none">
+              <ArtistPhoto artist={artist} sizes="(max-width: 640px) 50vw, (max-width: 768px) 33vw, 25vw" />
+            </div>
             <span className="mt-2 block font-semibold">{artist.name[lang]}</span>
             {artist.type && <span className="block text-sm text-accent">{artist.type}</span>}
           </button>

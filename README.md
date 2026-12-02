@@ -16,6 +16,10 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+## Season schedules
+
+Season dates, bilingual date labels, and local times are maintained in [`src/lib/content.ts`](src/lib/content.ts), along with the shared `seasonVenue`. They appear on the home page, season list, and season detail pages.
+
 ## Artist profiles
 
 Artist profiles are maintained in [`src/lib/content.ts`](src/lib/content.ts). To add a photo, place it in `public/images` and set the artist's `photo` to its path, such as `/images/artist.jpg`. Leave `photo` unset when no image is available.

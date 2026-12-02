@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { SeasonSchedule } from "@/components/SeasonSchedule";
 import { isLang, ui, seasons } from "@/lib/content";
 
 export const metadata = { title: "Seasons | সিজন" };
@@ -24,6 +25,7 @@ export default async function Seasons({ params }: { params: Promise<{ lang: stri
               </span>
               <h2 className="text-xl font-semibold">{s.title[lang]}</h2>
               {s.subtitle && <p className="text-sm text-muted">{s.subtitle[lang]}</p>}
+              <SeasonSchedule season={s} lang={lang} />
             </div>
           </Link>
         ))}
