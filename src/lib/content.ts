@@ -463,7 +463,7 @@ const artistProfiles: Artist[] = [
     photo: "/images/AAanik.jpg",
     photoPosition: "top",
     type: "Cello",
-    austinResidentSince: "2010",
+    austinResidentSince: "2011",
     performingSince: "2016",
     favoriteGenre: "All Good Music",
     seasons: [2, 3],
