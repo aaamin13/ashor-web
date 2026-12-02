@@ -2,6 +2,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { SeasonArtists } from "@/components/SeasonArtists";
 import { SeasonSchedule } from "@/components/SeasonSchedule";
+import { SeasonPlaybill } from "@/components/SeasonPlaybill";
 import { LANGS, isLang, ui, seasons, artists } from "@/lib/content";
 
 export function generateStaticParams() {
@@ -38,6 +39,7 @@ export default async function SeasonPage({ params }: { params: Promise<{ lang: s
           <SeasonArtists artists={cast} lang={lang} />
         </section>
       )}
+      <SeasonPlaybill season={s} artists={cast} lang={lang} />
     </div>
   );
 }

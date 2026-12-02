@@ -17,3 +17,200 @@ body {
   font-family: var(--font-bn), system-ui, sans-serif;
   line-height: 1.7;
 }
+
+.playbill {
+  background: #173a28;
+}
+
+.playbill:fullscreen {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 0;
+}
+
+.playbill-stage {
+  display: flex;
+  min-height: 400px;
+  aspect-ratio: 16 / 9;
+  overflow: auto;
+  background: radial-gradient(ellipse at 80% 10%, #315940, #173a28 70%);
+}
+
+.playbill:fullscreen .playbill-stage {
+  flex: 1;
+  min-height: 0;
+  aspect-ratio: auto;
+}
+
+.playbill-title-slide,
+.playbill-artist-slide {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 5%;
+  width: 100%;
+  padding: 5%;
+}
+
+.playbill-artwork {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 180px;
+}
+
+.playbill-title-copy h3,
+.playbill-artist-copy h3 {
+  margin: 0.1em 0;
+  font-size: clamp(2rem, 3.5vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.playbill-title-copy > p,
+.playbill-artist-copy {
+  font-size: clamp(0.9rem, 1.3vw, 1.2rem);
+}
+
+.playbill-eyebrow,
+.playbill-quote-label {
+  color: #e8c98e;
+  font-size: 0.8em;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.playbill-title-label {
+  margin-top: 1.5rem;
+  font-weight: 600;
+}
+
+.playbill-photo {
+  width: min(100%, 440px);
+  margin: auto;
+}
+
+.playbill-artist-type {
+  color: #e8c98e;
+  font-size: 1.2em;
+}
+
+.playbill-details {
+  margin-top: 1em;
+}
+
+.playbill-details div {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.6em;
+}
+
+.playbill-details dt {
+  font-weight: 600;
+}
+
+.playbill-details dt::after {
+  content: ":";
+}
+
+.playbill-artist-copy blockquote {
+  margin-top: 1em;
+  line-height: 1.5;
+}
+
+.playbill-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #102a1d;
+}
+
+.playbill-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.4rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.playbill-button:hover {
+  background: #315940;
+}
+
+.playbill-button:focus-visible {
+  outline: 2px solid #e8c98e;
+  outline-offset: 2px;
+}
+
+.playbill-button svg {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+.playbill-count {
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.playbill:fullscreen .playbill-title-copy h3,
+.playbill:fullscreen .playbill-artist-copy h3 {
+  font-size: clamp(2rem, min(4.5vw, 7vh), 6rem);
+}
+
+.playbill:fullscreen .playbill-title-copy > p,
+.playbill:fullscreen .playbill-artist-copy {
+  font-size: clamp(1rem, min(1.45vw, 2.4vh), 1.8rem);
+}
+
+.playbill:fullscreen .playbill-photo {
+  width: min(100%, 60vh);
+}
+
+@media (max-width: 640px) {
+  .playbill-stage {
+    aspect-ratio: auto;
+  }
+
+  .playbill-title-slide,
+  .playbill-artist-slide {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    padding: 1.5rem;
+  }
+
+  .playbill-artwork {
+    height: 220px;
+  }
+
+  .playbill-photo {
+    width: min(70%, 240px);
+  }
+
+  .playbill:fullscreen .playbill-photo {
+    width: min(70%, 240px);
+  }
+
+  .playbill-controls {
+    justify-content: center;
+    padding-inline: 0.35rem;
+  }
+
+  .playbill-button {
+    font-size: 0.75rem;
+  }
+
+  .playbill-count {
+    font-size: 0.75rem;
+  }
+}
