@@ -377,7 +377,7 @@ const artistProfiles: Artist[] = [
     austinResidentSince: "2018",
     performingSince: "2007",
     favoriteGenre: "Semi-classical",
-    seasons: [],
+    seasons: [3],
     blurb: "The high standard of performers and the musical storytelling methodology",
   },
   {
