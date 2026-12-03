@@ -28,7 +28,7 @@ Photos are cropped to a square; set `photoPosition: "top"` to align the crop to 
 
 Add season numbers to each artist's `seasons` array when known (for example, `seasons: [1, 3]`). Empty arrays are not displayed and do not add artists to a season's cast. Form responses are displayed as submitted in both language versions until translations are available.
 
-The artists page can be filtered by one or more seasons. Selecting multiple seasons shows artists from any of them; clearing the filter shows all artists, including those without an assigned season.
+The artists page can be filtered by seasons and individual artist types. Multiple selections within either group match any selected value; when both groups are selected, artists must match a selected season and a selected type. Clearing the filters shows all artists, including those without an assigned season or type. Combined roles are mapped to individual filter types in `src/components/ArtistList.tsx`; update that mapping when adding new combined role descriptions.
 
 Season detail pages show each season's cast as clickable artist cards. The profile dialog uses the same information and photo framing as the artists page; artists without a photo have a placeholder on their season card.
 
