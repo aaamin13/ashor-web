@@ -314,7 +314,7 @@ const artistProfiles: Artist[] = [
     photoPosition: "top",
     type: "Vocal",
     austinResidentSince: "2020",
-    performingSince: "200",
+    performingSince: "2000",
     favoriteGenre: "Soulful Melodies & Rock",
     seasons: [1, 2],
     blurb: "A shared energy where musicians celebrate sound, culture, and connection",
@@ -352,9 +352,13 @@ const artistProfiles: Artist[] = [
   },
   {
     name: { en: "Pritu", bn: "Pritu" },
-    photo: "/images/Pritu.png",
+    photo: "/images/Pritu.jpg",
     photoPosition: "top",
     type: "Vocal",
+    austinResidentSince: "2000",
+    performingSince: "2018",
+    favoriteGenre: "Old melodies that carry nostalgia",
+    blurb: "The unique aura of team Ashor",
     seasons: [1],
   },
   {
