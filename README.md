@@ -32,7 +32,7 @@ The artists page can be filtered by one or more seasons. Selecting multiple seas
 
 Season detail pages show each season's cast as clickable artist cards. The profile dialog uses the same information and photo framing as the artists page; artists without a photo have a placeholder on their season card.
 
-At the bottom of every season page, a digital playbill presents the season and its assigned artists. It automatically loops every 10 seconds while visible, with controls to pause, navigate, and enter fullscreen for projection. Artist slides use the existing profile fields and a short excerpt of the blurb; the complete profile remains available in the artist cards. Add artists to a season using their `seasons` arrays to include them in its playbill.
+At the bottom of every season page, a digital playbill presents the season and its assigned artists. It automatically loops every 5 seconds while visible, with controls to pause, navigate, and enter fullscreen for projection. Artist slides use the existing profile fields and a short excerpt of the blurb; the complete profile remains available in the artist cards. Add artists to a season using their `seasons` arrays to include them in its playbill.
 
 Each season's `playbillTheme` selects a palette inspired by its artwork: `warm`, `moonlight`, or `forest`. The corresponding colors are defined in `src/app/globals.css`.
 

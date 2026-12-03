@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { ArtistPhoto } from "@/components/ArtistProfile";
 import { seasonVenue, ui, type Artist, type Lang, type Season } from "@/lib/content";
 
-const SLIDE_DURATION = 10_000;
+const SLIDE_DURATION = 5_000;
 const BLURB_LIMIT = 180;
 
 function excerpt(text: string) {
