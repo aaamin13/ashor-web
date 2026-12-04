@@ -214,7 +214,7 @@ export type Artist = {
 // Form responses are shown as submitted in both languages until translations are available.
 const artistProfiles: Artist[] = [
   {
-    name: { en: "Sudip Paul", bn: "Sudip Paul" },
+    name: { en: "Sudip Paul", bn: "সুদীপ পাল" },
     photo: "/images/img_1_1714151623759 - Sudip Paul.jpg",
     photoPosition: "top",
     type: "Vocal",
@@ -225,7 +225,7 @@ const artistProfiles: Artist[] = [
     blurb: "The care and love into making such an intricately planned musical program",
   },
    {
-    name: { en: "Anuj", bn: "Anuj" },
+    name: { en: "Anuj", bn: "অনুজ" },
     photo: "/images/Anuj.png",
     photoPosition: "top",
     type: "Vocal",
@@ -236,7 +236,7 @@ const artistProfiles: Artist[] = [
     blurb: "The musical 'Adda' and practicing with such talented musicians",
   },
   {
-    name: { en: "Argha", bn: "Argha" },
+    name: { en: "Argha", bn: "অর্ঘ্য" },
     photo: "/images/Argha.jpg",
     photoPosition: "top",
     type: "Tabla & Drums",
@@ -247,7 +247,7 @@ const artistProfiles: Artist[] = [
     blurb: "Collaboration and pushing my limits to become a better performer",
   },
   {
-    name: { en: "Farah Zia", bn: "Farah Zia" },
+    name: { en: "Farah Zia", bn: "ফারাহ জিয়া" },
     photo: "/images/Farah Zia.jpg",
     photoPosition: "top",
     type: "Vocal",
@@ -258,7 +258,7 @@ const artistProfiles: Artist[] = [
     blurb: "The chance to hear beautiful voices and be part of such a talented group",
   },
   {
-    name: { en: "Elham", bn: "Elham" },
+    name: { en: "Elham", bn: "এলহাম" },
     photo: "/images/Elham.png",
     photoPosition: "top",
     type: "Visuals",
@@ -269,7 +269,7 @@ const artistProfiles: Artist[] = [
     blurb: "The mashup songs",
   },
   {
-    name: { en: "Tulu", bn: "Tulu" },
+    name: { en: "Tulu", bn: "টুলু" },
     photo: "/images/Tulu.jpg",
     photoScale: 1.7,
     photoScaleOrigin: "center",
@@ -278,7 +278,7 @@ const artistProfiles: Artist[] = [
     seasons: [1],
   },
   {
-    name: { en: "Tausif", bn: "Tausif" },
+    name: { en: "Tausif", bn: "তৌসিফ" },
     photo: "/images/Tausif.jpg",
     photoPosition: "top",
     type: "Vocal, Electric Guitar, Harmonica",
@@ -289,7 +289,7 @@ const artistProfiles: Artist[] = [
     blurb: "Learning unfamiliar songs and rapidly improving my musicality.",
   },
   {
-    name: { en: "Humayra Afroze Luna", bn: "Humayra Afroze Luna" },
+    name: { en: "Humayra Afroze Luna", bn: "হুমায়রা আফরোজ লুনা" },
     photo: "/images/Luna.jpg",
     photoPosition: "top",
     type: "Vocal",
@@ -300,7 +300,7 @@ const artistProfiles: Artist[] = [
     blurb: "A dedicated show for our community to perform with live music instead of karaoke",
   },
   {
-    name: { en: "Sumana", bn: "Sumana" },
+    name: { en: "Sumana", bn: "সুমনা" },
     photo: "/images/Sumana.png",
     photoPosition: "top",
     type: "Vocal",
@@ -311,7 +311,7 @@ const artistProfiles: Artist[] = [
     blurb: "Bound together by a single love: the excitement lives in the name itself.",
   },
   {
-    name: { en: "Mahbub", bn: "Mahbub" },
+    name: { en: "Mahbub", bn: "মাহবুব" },
     photo: "/images/Mahbub.png",
     photoPosition: "top",
     type: "Vocal",
@@ -322,7 +322,7 @@ const artistProfiles: Artist[] = [
     blurb: "A shared energy where musicians celebrate sound, culture, and connection",
   },
   {
-    name: { en: "Raka", bn: "Raka" },
+    name: { en: "Raka", bn: "রাকা" },
     photo: "/images/Raka.jpg",
     photoPosition: "top",
     type: "Vocal",
@@ -333,7 +333,7 @@ const artistProfiles: Artist[] = [
     blurb: "Pial Bhai’s experimentation with the arrangement - new vision and direction to a song/composition that makes the experience so much more meaningful and funs",
   },
   {
-    name: { en: "Shubho", bn: "Shubho" },
+    name: { en: "Shubho", bn: "শুভ" },
     photo: "/images/Shubho.png",
     photoPosition: "top",
     type: "Lights",
@@ -343,7 +343,7 @@ const artistProfiles: Artist[] = [
     blurb: "Building a major platform to promote Bangla songs and local talent",
   },
   {
-    name: { en: "Tahsin", bn: "Tahsin" },
+    name: { en: "Tahsin", bn: "তাহসিন" },
     photo: "/images/Tahsin.png",
     photoPosition: "top",
     type: "Script",
@@ -353,7 +353,7 @@ const artistProfiles: Artist[] = [
     blurb: "Watching friends collaborate and perform alongside new talents",
   },
   {
-    name: { en: "Pritu", bn: "Pritu" },
+    name: { en: "Pritu", bn: "প্রিতু" },
     photo: "/images/Pritu.jpg",
     photoPosition: "top",
     type: "Vocal",
@@ -364,7 +364,7 @@ const artistProfiles: Artist[] = [
     seasons: [1],
   },
   {
-    name: { en: "Riyan Khandker", bn: "Riyan Khandker" },
+    name: { en: "Riyan Khandker", bn: "রিয়ান খন্দকার" },
     photo: "/images/IMG_4971 - Riyan K.jpeg",
     type: "Vocals and Keyboard/Piano",
     austinResidentSince: "2003",
@@ -374,7 +374,7 @@ const artistProfiles: Artist[] = [
     blurb: "It gives me the opportunity to continue expressing my passion and skills for music while connecting with my roots as a first-generation Bengali American.",
   },
   {
-    name: { en: "Galib Hassan", bn: "Galib Hassan" },
+    name: { en: "Galib Hassan", bn: "গালিব হাসান" },
     photo: "/images/PXL_20240629_234910729~2 (1) - Galib Hassan.jpg",
     photoPosition: "top",
     displayLast: 2,
@@ -386,7 +386,7 @@ const artistProfiles: Artist[] = [
     blurb: "Seeing a new blend of artists working together for each performance.",
   },
   {
-    name: { en: "Soham Roy", bn: "Soham Roy" },
+    name: { en: "Soham Roy", bn: "সোহম রায়" },
     photo: "/images/IMG-20261125-WA0001 - Soham Roy.jpg",
     type: "Instrument - flute",
     austinResidentSince: "2018",
@@ -396,7 +396,7 @@ const artistProfiles: Artist[] = [
     blurb: "The high standard of performers and the musical storytelling methodology",
   },
   {
-    name: { en: "Nusha Tarannum", bn: "Nusha Tarannum" },
+    name: { en: "Nusha Tarannum", bn: "নুশা তারান্নুম" },
     photo: "/images/IMG_5916 - nusha tarannum.jpeg",
     photoScale: 1.5,
     photoScaleOrigin: "center",
@@ -407,7 +407,7 @@ const artistProfiles: Artist[] = [
     blurb: "I am doing the visuals so I am excited about how everything will come together!",
   },
   {
-    name: { en: "Progga Chirontoni", bn: "Progga Chirontoni" },
+    name: { en: "Progga Chirontoni", bn: "প্রজ্ঞা চিরন্তনী" },
     photo: "/images/Progga.jpeg",
     type: "Vocal",
     austinResidentSince: "2018",
@@ -417,7 +417,7 @@ const artistProfiles: Artist[] = [
     blurb: "I love how music and good artistry brings people together! Having grown up singing, I am excited to present a beautiful musical evening with all the talented musicians on stage and be part of a meaningful presentation of the music of Bangla.",
   },
   {
-    name: { en: "Dolon", bn: "Dolon" },
+    name: { en: "Dolon", bn: "দোলন" },
     photo: "/images/IMG_1124 - Dolon Darpan Mahmud.jpeg",
     photoPosition: "top",
     type: "Vocal",
@@ -428,7 +428,7 @@ const artistProfiles: Artist[] = [
     blurb: "I’m excited to work with all the amazing artists and musical genius’s on same stage.",
   },
   {
-    name: { en: "Sheikh Dina", bn: "Sheikh Dina" },
+    name: { en: "Sheikh Dina", bn: "শেখ দিনা" },
     photo: "/images/8e7b27df-e397-44e3-a834-f6bbfd7a2bf8 - SHEIKH DINA.jpeg",
     photoPosition: "top",
     type: "Vocal",
@@ -439,7 +439,7 @@ const artistProfiles: Artist[] = [
     blurb: "First and foremost, bringing Bangla music to life abroad, with the right musical arrangements, talented musicians, and people who genuinely share the same passion, would have been almost impossible if I hadn’t seen Ashor.\nI’m truly grateful to have found a space where our music, culture, and creativity can come together and flourish. It takes a great initiative to bring people like us together and create opportunities to celebrate our roots through music.\n\nWhat a beautiful initiative, and what beautiful people behind it. ❤️",
   },
   {
-    name: { en: "Farah Amin", bn: "Farah Amin" },
+    name: { en: "Farah Amin", bn: "ফারাহ আমিন" },
     photo: "/images/IMG_9627 - Farah Amin.jpeg",
     type: "Host",
     austinResidentSince: "1997",
@@ -449,7 +449,7 @@ const artistProfiles: Artist[] = [
     blurb: "Seeing participants’ passion for music and the theme based program concept",
   },
   {
-    name: { en: "Rana Parvez", bn: "Rana Parvez" },
+    name: { en: "Rana Parvez", bn: "রানা পারভেজ" },
     photo: "/images/IMG_7610 - Rana Parvez.jpeg",
     photoPosition: "top",
     type: "Vocal",
@@ -460,7 +460,7 @@ const artistProfiles: Artist[] = [
     blurb: "Serving musicians who use their gifts to spread love, compassion, joy and connection throughout our communities.",
   },
   {
-    name: { en: "Rajesh Deb", bn: "Rajesh Deb" },
+    name: { en: "Rajesh Deb", bn: "রাজেশ দেব" },
     photo: "/images/Raj.jpeg",
     photoPosition: "top",
     photoScale: 1.15,
@@ -473,7 +473,7 @@ const artistProfiles: Artist[] = [
     blurb: "I love the idea of presenting songs in a unique way instead of sticking to a traditional style of singing, like creating a mashup by blending multiple songs together. This year, I'm especially looking forward to exploring patriotic songs I don’t usually choose to sing, and working with talented musicians always brings new energy, creativity, and inspiration to the music.",
   },
   {
-    name: { en: "Suma Barman", bn: "Suma Barman" },
+    name: { en: "Suma Barman", bn: "সুমা বর্মন" },
     photo: "/images/Suma.png",
     photoPosition: "top",
     photoScale: 1.15,
@@ -486,7 +486,7 @@ const artistProfiles: Artist[] = [
     blurb: "I enjoy singing at Ashor because working with such talented musicians allows me to present my songs in a beautiful way. The show has clear themes, and they carefully choose songs that suit each singer's voice.",
   },
   {
-    name: { en: "Subhajit Naha", bn: "Subhajit Naha" },
+    name: { en: "Subhajit Naha", bn: "শুভজিৎ নাহা" },
     photo: "/images/d6c7350b-51de-4022-8abd-9ab2f0c6671a - Subhajit Naha.jpeg",
     type: "Tabla and Bass",
     austinResidentSince: "2017",
@@ -496,7 +496,7 @@ const artistProfiles: Artist[] = [
     blurb: "It’s this attention to detail that sets this event apart as the only community event in Austin that truly honors the nuances of musical arrangements",
   },
   {
-    name: { en: "Zunaid Siddique", bn: "Zunaid Siddique" },
+    name: { en: "Zunaid Siddique", bn: "জুনায়েদ সিদ্দিক" },
     photo: "/images/216DC4C3-1BD8-4A16-894E-886F49894994 - Zunaid Siddique.JPG",
     photoPosition: "top",
     type: "Logistics",
@@ -505,7 +505,7 @@ const artistProfiles: Artist[] = [
     blurb: "Great to see local talents performing at such a high standard",
   },
   {
-    name: { en: "Midori", bn: "Midori" },
+    name: { en: "Midori", bn: "মিদোরি" },
     photo: "/images/Midori.jpeg",
     type: "Vocal",
     austinResidentSince: "",
@@ -514,7 +514,7 @@ const artistProfiles: Artist[] = [
     seasons: [1, 3],
   },
   {
-    name: { en: "Aanik", bn: "Aanik" },
+    name: { en: "Aanik", bn: "আনিক" },
     photo: "/images/AAanik.jpg",
     photoPosition: "top",
     type: "Cello",
@@ -525,7 +525,7 @@ const artistProfiles: Artist[] = [
     blurb: "The unique experience of bringing the Cello into the world of Bangla music",
   },
   {
-    name: { en: "Masud Khandker", bn: "Masud Khandker" },
+    name: { en: "Masud Khandker", bn: "মাসুদ খন্দকার" },
     photo: "/images/Masud - Masud Khandker.JPEG",
     displayLast: 1,
     type: "Vocal",
@@ -536,7 +536,7 @@ const artistProfiles: Artist[] = [
     blurb: "Discovering and working with talented local artists (Austinites).",
   },
   {
-    name: { en: "Pial", bn: "Pial" },
+    name: { en: "Pial", bn: "পিয়াল" },
     photo: "/images/8af33266-36bf-4ed3-8edd-3ffc09d8669a - Pial.jpeg",
     displayLast: 3,
     type: "কিছু পারি না",
