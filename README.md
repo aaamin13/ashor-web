@@ -20,15 +20,15 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 Season dates, bilingual date labels, and local times are maintained in [`src/lib/content.ts`](src/lib/content.ts), along with the shared `seasonVenue`. They appear on the home page, season list, and season detail pages.
 
-Unofficial full-show playlist links and ordered song lists are maintained in [`src/lib/seasonVideos.ts`](src/lib/seasonVideos.ts). Add confidently matched individual YouTube video IDs to a song's `clips`; leave uncertain matches without a clip until verified. A song can have multiple clips, including partial medleys. Season pages indicate that these are unofficial recordings, and the full playlists include MC segments.
+Unofficial full-show playlist links, video credits, and ordered song lists are maintained in [`src/lib/seasonVideos.ts`](src/lib/seasonVideos.ts). Add confidently matched individual YouTube video IDs to a song's `clips`; leave uncertain matches without a clip until verified. A song can have multiple clips, including partial medleys. Season pages indicate that these are unofficial recordings, and the full playlists include MC segments.
 
-For example, replace an unmatched entry with the following, using the video's own title and the ID after `v=` in its YouTube URL:
+Set `title` and `titleBn` for each song and clip. For example, replace an unmatched entry with the following, using the video's own title, its Bangla-script equivalent, and the ID after `v=` in its YouTube URL:
 
 ```ts
-{ title: "Alada Alada", clips: [{ title: "Video title", videoId: "VIDEO_ID" }] },
+{ title: "Alada Alada", titleBn: "আলাদা আলাদা", clips: [{ title: "Video title", titleBn: "ভিডিওর শিরোনাম", videoId: "VIDEO_ID" }] },
 ```
 
-The song link and its YouTube thumbnail appear automatically. Add another object to `clips` when a song or medley has multiple videos.
+The song link and its YouTube thumbnail appear automatically on the season page and in the season-filtered unofficial videos section of the Videos page. Add another object to `clips` when a song or medley has multiple videos.
 
 ## Artist profiles
 

@@ -56,6 +56,7 @@ export const ui = {
   },
   gallery: { en: "Videos & photos", bn: "ভিডিও ও ছবি" },
   unofficialRecordings: { en: "Unofficial recordings. Official videos will be added when available.", bn: "অনানুষ্ঠানিক ভিডিও। অফিসিয়াল ভিডিও পাওয়া গেলে যোগ করা হবে।" },
+  videoCredit: { en: "Video credit", bn: "ভিডিও কৃতজ্ঞতা" },
   watchFullPlaylist: { en: "Watch the full show playlist on YouTube", bn: "ইউটিউবে সম্পূর্ণ অনুষ্ঠানের প্লেলিস্ট দেখুন" },
   playlistIncludesMc: { en: "The full playlist includes introductions and MC segments.", bn: "সম্পূর্ণ প্লেলিস্টে সূচনা ও সঞ্চালনার অংশও রয়েছে।" },
   setList: { en: "Set list", bn: "গানের তালিকা" },
@@ -95,6 +96,7 @@ export const ui = {
   favoriteGenre: { en: "Favorite genre", bn: "প্রিয় সংগীতধারা" },
   ashorExcitement: { en: "What excites me about Ashor", bn: "আসর নিয়ে আমার উচ্ছ্বাস" },
   videosTitle: { en: "Official Videos", bn: "অফিসিয়াল ভিডিও" },
+  unofficialVideosTitle: { en: "Unofficial videos", bn: "অনানুষ্ঠানিক ভিডিও" },
   videosIntro: {
     en: "Ashor-approved videos will be linked here.",
     bn: "আসর-অনুমোদিত ভিডিওর লিংক এখানে থাকবে।",
