@@ -1,4 +1,5 @@
 import { ExternalLink, ListVideo } from "lucide-react";
+import Image from "next/image";
 import { ui, type Lang, type Season } from "@/lib/content";
 import type { SeasonVideoCollection } from "@/lib/seasonVideos";
 
@@ -25,14 +26,23 @@ export function SeasonVideos({ season, collection, lang }: { season: Season; col
           <li key={`${index}-${recording.title}`} className="recordings-item rounded-md px-4 py-3">
             <div className="flex gap-3">
               <span className="recordings-number shrink-0 font-semibold">{String(index + 1).padStart(2, "0")}</span>
-              <div>
+              <div className="min-w-0">
                 <p className="font-semibold">{recording.title}</p>
                 {recording.clips?.length ? (
-                  <ul className="mt-2 space-y-1">
+                  <ul className="mt-2 space-y-2">
                     {recording.clips.map((clip) => (
                       <li key={clip.videoId}>
-                        <a href={`https://www.youtube.com/watch?v=${clip.videoId}`} target="_blank" rel="noopener noreferrer" className="recordings-link inline-flex items-center gap-1 text-sm underline underline-offset-2">
-                          {ui.watchClip[lang]}: {clip.title} <ExternalLink aria-hidden="true" className="h-3.5 w-3.5 shrink-0" />
+                        <a href={`https://www.youtube.com/watch?v=${clip.videoId}`} target="_blank" rel="noopener noreferrer" className="recordings-link inline-flex max-w-full items-center gap-3 text-sm">
+                          <Image
+                            src={`https://i.ytimg.com/vi/${clip.videoId}/mqdefault.jpg`}
+                            alt=""
+                            width={96}
+                            height={54}
+                            className="h-[54px] w-24 shrink-0 rounded object-cover"
+                          />
+                          <span className="min-w-0 underline underline-offset-2">
+                            {ui.watchClip[lang]}: {clip.title} <ExternalLink aria-hidden="true" className="inline h-3.5 w-3.5" />
+                          </span>
                         </a>
                       </li>
                     ))}

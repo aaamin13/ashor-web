@@ -22,6 +22,14 @@ Season dates, bilingual date labels, and local times are maintained in [`src/lib
 
 Unofficial full-show playlist links and ordered song lists are maintained in [`src/lib/seasonVideos.ts`](src/lib/seasonVideos.ts). Add confidently matched individual YouTube video IDs to a song's `clips`; leave uncertain matches without a clip until verified. A song can have multiple clips, including partial medleys. Season pages indicate that these are unofficial recordings, and the full playlists include MC segments.
 
+For example, replace an unmatched entry with the following, using the video's own title and the ID after `v=` in its YouTube URL:
+
+```ts
+{ title: "Alada Alada", clips: [{ title: "Video title", videoId: "VIDEO_ID" }] },
+```
+
+The song link and its YouTube thumbnail appear automatically. Add another object to `clips` when a song or medley has multiple videos.
+
 ## Artist profiles
 
 Artist profiles are maintained in [`src/lib/content.ts`](src/lib/content.ts). To add a photo, place it in `public/images` and set the artist's `photo` to its path, such as `/images/artist.jpg`. Leave `photo` unset when no image is available.
