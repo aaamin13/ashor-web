@@ -20,6 +20,8 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 Season dates, bilingual date labels, and local times are maintained in [`src/lib/content.ts`](src/lib/content.ts), along with the shared `seasonVenue`. They appear on the home page, season list, and season detail pages.
 
+Unofficial full-show playlist links and ordered song lists are maintained in [`src/lib/seasonVideos.ts`](src/lib/seasonVideos.ts). Add confidently matched individual YouTube video IDs to a song's `clips`; leave uncertain matches without a clip until verified. A song can have multiple clips, including partial medleys. Season pages indicate that these are unofficial recordings, and the full playlists include MC segments.
+
 ## Artist profiles
 
 Artist profiles are maintained in [`src/lib/content.ts`](src/lib/content.ts). To add a photo, place it in `public/images` and set the artist's `photo` to its path, such as `/images/artist.jpg`. Leave `photo` unset when no image is available.

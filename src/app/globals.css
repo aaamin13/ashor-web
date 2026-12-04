@@ -18,6 +18,48 @@ body {
   line-height: 1.7;
 }
 
+.season-recordings {
+  --recordings-background: #173a28;
+  --recordings-surface: #315940;
+  --recordings-accent: #e8c98e;
+  color: #f5f1e6;
+  background: var(--recordings-background);
+}
+
+.season-recordings[data-theme="warm"] {
+  --recordings-background: #29170f;
+  --recordings-surface: #523323;
+  --recordings-accent: #f1ce96;
+}
+
+.season-recordings[data-theme="moonlight"] {
+  --recordings-background: #061b33;
+  --recordings-surface: #174264;
+  --recordings-accent: #c3e6f4;
+}
+
+.recordings-item {
+  background: var(--recordings-surface);
+}
+
+.recordings-number, .recordings-link {
+  color: var(--recordings-accent);
+}
+
+.recordings-playlist {
+  color: var(--recordings-background);
+  background: var(--recordings-accent);
+}
+
+.recordings-link:hover, .recordings-playlist:hover {
+  opacity: 0.85;
+}
+
+.recordings-link:focus-visible, .recordings-playlist:focus-visible {
+  outline: 2px solid var(--recordings-accent);
+  outline-offset: 3px;
+}
+
 .playbill {
   --playbill-background: #173a28;
   --playbill-glow: #315940;
